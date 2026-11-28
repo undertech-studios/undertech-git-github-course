@@ -12,7 +12,7 @@ Este curso utiliza una **metodología dual**:
 
 Accede a todo el material audiovisual y guías en formato PDF a través del siguiente enlace oficial:
 
-👉 **[📁 Carpeta Principal del Curso en Google Drive](https://drive.google.com/drive/folders/1p6220IFPe17qp8eau1gJ1j9q1tGjAPvJ?usp=sharing)**
+👉 **[📁 Carpeta Principal del Curso en Google Drive](https://drive.google.com/drive/folders/1UR9HWimoIbKuRYSh47YW96Za4y6fbgAR?usp=sharing)**
 
 *(Dentro encontrarás la  con la hoja de ruta visual completa y las lecciones ordenadas por módulos).*
 
