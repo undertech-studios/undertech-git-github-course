@@ -1,4 +1,4 @@
-# 🚀 Curso Práctico de Git y GitHub | Undertech Studios
+# Curso Práctico de Git y GitHub | Undertech Studios
 
 ![Nivel]([suspicious link removed])
 ![Licencia]([suspicious link removed])
