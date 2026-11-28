@@ -39,7 +39,7 @@ Este repositorio está organizado como un **Monorepo** interactivo:
 
 ## 🚀 4. ¿Cómo Empezar el Curso?
 
-1. **Lee la teoría**: Entra a la carpeta de [Google Drive](https://drive.google.com/drive/folders/1p6220IFPe17qp8eau1gJ1j9q1tGjAPvJ?usp=sharing) y revisa la lección correspondiente.
+1. **Lee la teoría**: Entra a la carpeta de [Google Drive](https://drive.google.com/drive/folders/1UR9HWimoIbKuRYSh47YW96Za4y6fbgAR?usp=sharing) y revisa la lección correspondiente.
 2. **Clona este repositorio**: Abre tu terminal y descarga el código a tu equipo local:
    
 3. **Resuelve los ejercicios**: Entra a cada carpeta de  y sigue las instrucciones del  individual.
